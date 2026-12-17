@@ -56,10 +56,14 @@ _autosave-*
 *.kicad_sch-bak
 *-backups/
 
-# 로컬 PDF 출력 및 검토용 미리보기
+# 로컬 PDF 출력
 /output/pdf/Sketch1.pdf
-/tmp/pdfs/Sketch1-preview.png
-/tmp/pdfs/table-review/page-*.png
+
+# 임시 작업 파일
+/tmp/
+
+# 로컬 CAD 설계 및 출력물
+/output/cad/
 
 # 로컬 버튼 PCB 설계 작업
 /hardware/button80/
