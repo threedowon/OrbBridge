@@ -1,8 +1,8 @@
 {
   "songId": "AMAZING_GRACE",
-  "title": "AMAZING GRACE",
+  "title": "Amazing Grace",
   "artist": "",
-  "bpm": 120,
+  "bpm": 72,
   "range": [
     "C4",
     "C5"
@@ -12,7 +12,7 @@
       "step": 1,
       "note": "C4",
       "duration": 1,
-      "velocity": 72,
+      "velocity": 65,
       "harmony": [
         "E4",
         "G4"
@@ -20,29 +20,29 @@
     },
     {
       "step": 2,
-      "note": "G4",
+      "note": "F4",
       "duration": 2,
-      "velocity": 80,
+      "velocity": 76,
       "harmony": [
-        "C4",
-        "E4"
+        "A4",
+        "C5"
       ]
     },
     {
       "step": 3,
       "note": "A4",
       "duration": 0.5,
-      "velocity": 83,
+      "velocity": 80,
       "harmony": [
-        "C4",
-        "F4"
+        "F4",
+        "C5"
       ]
     },
     {
       "step": 4,
       "note": "G4",
-      "duration": 0.5,
-      "velocity": 76,
+      "duration": 0.25,
+      "velocity": 73,
       "harmony": [
         "C4",
         "E4"
@@ -50,59 +50,63 @@
     },
     {
       "step": 5,
-      "note": "A4",
-      "duration": 2,
-      "velocity": 81,
-      "harmony": [
-        "C4",
-        "F4"
-      ]
-    },
-    {
-      "step": 6,
-      "note": "G4",
-      "duration": 1,
-      "velocity": 77,
-      "harmony": [
-        "C4",
-        "E4"
-      ]
-    },
-    {
-      "step": 7,
       "note": "F4",
-      "duration": 2,
-      "velocity": 73,
+      "duration": 0.25,
+      "velocity": 69,
       "harmony": [
         "A4",
         "C5"
       ]
     },
     {
-      "step": 8,
-      "note": "D4",
-      "duration": 1,
-      "velocity": 70,
+      "step": 6,
+      "note": "A4",
+      "duration": 2,
+      "velocity": 78,
       "harmony": [
-        "G4",
-        "B4"
+        "F4",
+        "C5"
+      ]
+    },
+    {
+      "step": 7,
+      "note": "G4",
+      "duration": 1,
+      "velocity": 73,
+      "harmony": [
+        "C4",
+        "E4"
+      ]
+    },
+    {
+      "step": 8,
+      "note": "F4",
+      "duration": 2,
+      "velocity": 72,
+      "harmony": [
+        "A4",
+        "C5"
       ]
     },
     {
       "step": 9,
-      "note": "C4",
-      "duration": 2,
-      "velocity": 67,
+      "note": "D4",
+      "duration": 1,
+      "velocity": 68,
       "harmony": [
-        "E4",
-        "G4"
+        "F4",
+        "A4"
       ]
     },
     {
       "step": 10,
-      "note": "REST",
-      "duration": 1,
-      "velocity": 127
+      "note": "C4",
+      "duration": 2,
+      "velocity": 64,
+      "harmony": [
+        "E4",
+        "G4"
+      ]
     },
     {
       "step": 11,
